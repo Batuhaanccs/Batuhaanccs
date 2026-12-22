@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1320 272" width="1584" height="326.4">
+<title>Batuhan Tunç</title>
+<desc>Developer tools, graphics, backend and games. One fox design, depicted as a wireframe, a shaded model and a pixel sprite.</desc>
+<defs>
+  <linearGradient id="sky" x2="1" y2=".28"><stop stop-color="#101721"/><stop offset="1" stop-color="#112834"/></linearGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+    <path d="M11 9.5v3m-1.5-1.5h3" fill="none" stroke="#a9ede1" stroke-width="1.25" stroke-opacity=".17"/>
+  </pattern>
+  <g id="lines" fill="none" stroke="currentColor" stroke-linejoin="round">
+    <path d="M0-40L-27-36 -75-83 -63-14 -82 11 -64 13 -71 21 -26 52 -10 72 0 78 M0 52L-26 52 -22 16 -64 13 -48-11 -63-14 -27-36 -48-11 -22 16 -27-36 0-18 -22 16 -10 54 0 52 M-48-11L-75-83M-82 11L-48-11 0-18M-71 21L-22 16M-26 52L-64 13 M-22 16L0 31 -10 54 -26 52M-10 54L-10 72M-10 54L0 68 -10 72M0-40V78"/>
+  </g>
+  <g id="wire" stroke-linejoin="round">
+    <use xlink:href="#lines" stroke-width="1.5" color="#71c6c3"/>
+    <path d="M-42 9l21 6-1 8-13-5z" fill="#b3fdec"/>
+    <g fill="#e5fff5" stroke="#1c4550">
+      <circle cx="-75" cy="-83" r="3"/><circle cx="-27" cy="-36" r="3"/><circle cx="-48" cy="-11" r="3"/>
+      <circle cx="-82" cy="11" r="3"/><circle cx="-26" cy="52" r="3"/><circle cx="-10" cy="54" r="3"/>
+      <circle cx="0" cy="-40" r="3"/><circle cx="0" cy="78" r="3"/><circle cx="0" cy="-18" r="3"/>
+    </g>
+  </g>
+  <g id="fox" stroke-linejoin="round">
+    <path fill="#ee6c38" d="M1-40L-27-36 -75-83 -63-14 -82 11 -64 13 -71 21 -26 52 -10 72 1 78Z"/>
+    <path fill="#ffba62" d="M-75-83l48 47-9 11z"/>
+    <path fill="#ff8f49" d="M-75-83l39 58-27 11z"/>
+    <path fill="#6d3645" d="M-65-59l25 33-17 9z"/>
+    <path fill="#362938" d="M-65-59l19 37-11 5z"/>
+    <path fill="#ffae51" d="M-63-14l36-22-21 25z"/>
+    <path fill="#ff8e40" d="M-82 11l34-22-15-3z"/>
+    <path fill="#d64f2e" d="M-82 11l34-22-16 24z"/>
+    <path fill="#f98132" d="M-48-11l21-25 5 52z"/>
+    <path fill="#ffa044" d="M-27-36L1-40V-17z"/>
+    <path fill="#f98132" d="M-27-36L1-18 -22 16z"/>
+    <path fill="#ffb249" d="M-22 16L1-18v49z"/>
+    <path fill="#f8883e" d="M-22 16L1 31-10 54z"/>
+    <path fill="#fff4d0" d="M-71 21l7-8 42 3-4 36z"/>
+    <path fill="#f3c699" d="M-71 21l49-5-4 36z"/>
+    <path fill="#ffe0b5" d="M-71 21l49-5-14 22z"/>
+    <path fill="#fff3d7" d="M-26 52l4-36 12 38-1 18z"/>
+    <path fill="#d98359" d="M-48-11l26 27-42-3z"/>
+    <path fill="#fff9df" d="M-44 12l22 4-14 22z"/>
+    <path fill="#301f2c" d="M-42 9l21 6-1 8-13-5z"/>
+    <path fill="#fff8dc" d="M-10 54L1 51v27l-11-6z"/>
+    <path fill="#2b1d29" d="M1 51l-12 3 2 8L1 69z"/>
+    <path fill="#614450" d="M-11 54L1 51v6z"/>
+  </g>
+  <g id="next" fill="none" stroke="#7eaaa9" stroke-width="2.4"><path d="M-13 0h26M6-7l7 7-7 7"/></g>
+  <g id="pixel" shape-rendering="crispEdges"><path fill="#f67a38" d="M-10 -10h1v1h-1zM9 -10h1v1h-1zM-10 -9h1v1h-1zM-9 -9h1v1h-1zM8 -9h1v1h-1zM9 -9h1v1h-1zM-10 -8h1v1h-1zM-8 -8h1v1h-1zM7 -8h1v1h-1zM9 -8h1v1h-1zM-10 -7h1v1h-1zM-7 -7h1v1h-1zM6 -7h1v1h-1zM9 -7h1v1h-1zM-10 -6h1v1h-1zM-6 -6h1v1h-1zM5 -6h1v1h-1zM9 -6h1v1h-1zM-9 -5h1v1h-1zM-5 -5h1v1h-1zM-4 -5h1v1h-1zM-3 -5h1v1h-1zM2 -5h1v1h-1zM3 -5h1v1h-1zM4 -5h1v1h-1zM8 -5h1v1h-1zM-9 -4h1v1h-1zM-5 -4h1v1h-1zM4 -4h1v1h-1zM8 -4h1v1h-1zM-9 -3h1v1h-1zM-8 -3h1v1h-1zM-5 -3h1v1h-1zM-4 -3h1v1h-1zM3 -3h1v1h-1zM4 -3h1v1h-1zM7 -3h1v1h-1zM8 -3h1v1h-1zM-9 -2h1v1h-1zM-8 -2h1v1h-1zM-3 -2h1v1h-1zM-2 -2h1v1h-1zM1 -2h1v1h-1zM2 -2h1v1h-1zM7 -2h1v1h-1zM8 -2h1v1h-1zM-10 -1h1v1h-1zM-9 -1h1v1h-1zM-8 -1h1v1h-1zM-3 -1h1v1h-1zM-2 -1h1v1h-1zM1 -1h1v1h-1zM2 -1h1v1h-1zM7 -1h1v1h-1zM8 -1h1v1h-1zM9 -1h1v1h-1zM-2 0h1v1h-1zM1 0h1v1h-1zM-1 1h1v1h-1zM0 1h1v1h-1zM-3 2h1v1h-1zM-2 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM-2 3h1v1h-1zM1 3h1v1h-1zM-2 4h1v1h-1zM1 4h1v1h-1z"/>
+    <path fill="#ffb850" d="M-9 -8h1v1h-1zM8 -8h1v1h-1zM-8 -7h1v1h-1zM7 -7h1v1h-1zM-7 -6h1v1h-1zM6 -6h1v1h-1zM-2 -5h1v1h-1zM-1 -5h1v1h-1zM0 -5h1v1h-1zM1 -5h1v1h-1zM-4 -4h1v1h-1zM-3 -4h1v1h-1zM-2 -4h1v1h-1zM-1 -4h1v1h-1zM0 -4h1v1h-1zM1 -4h1v1h-1zM2 -4h1v1h-1zM3 -4h1v1h-1zM-3 -3h1v1h-1zM-2 -3h1v1h-1zM-1 -3h1v1h-1zM0 -3h1v1h-1zM1 -3h1v1h-1zM2 -3h1v1h-1zM-1 -2h1v1h-1zM0 -2h1v1h-1zM-1 -1h1v1h-1zM0 -1h1v1h-1zM-3 0h1v1h-1zM-1 0h1v1h-1zM0 0h1v1h-1zM2 0h1v1h-1zM-3 1h1v1h-1zM-2 1h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM-1 2h1v1h-1zM0 2h1v1h-1zM-1 3h1v1h-1zM0 3h1v1h-1zM-1 4h1v1h-1zM0 4h1v1h-1zM-1 5h1v1h-1zM0 5h1v1h-1z"/>
+    <path fill="#533245" d="M-9 -7h1v1h-1zM8 -7h1v1h-1zM-8 -6h1v1h-1zM7 -6h1v1h-1zM-7 -5h1v1h-1zM6 -5h1v1h-1zM-7 -4h1v1h-1zM6 -4h1v1h-1zM-6 0h1v1h-1zM5 0h1v1h-1zM-2 7h1v1h-1zM-1 7h1v1h-1zM0 7h1v1h-1zM1 7h1v1h-1z"/>
+    <path fill="#281d2a" d="M-9 -6h1v1h-1zM8 -6h1v1h-1zM-8 -5h1v1h-1zM7 -5h1v1h-1zM-8 -4h1v1h-1zM7 -4h1v1h-1zM-6 -1h1v1h-1zM-5 -1h1v1h-1zM4 -1h1v1h-1zM5 -1h1v1h-1zM-5 0h1v1h-1zM-4 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM-1 8h1v1h-1zM0 8h1v1h-1z"/>
+    <path fill="#ca4929" d="M-6 -5h1v1h-1zM5 -5h1v1h-1zM-6 -4h1v1h-1zM5 -4h1v1h-1zM-7 -3h1v1h-1zM-6 -3h1v1h-1zM5 -3h1v1h-1zM6 -3h1v1h-1zM-7 -2h1v1h-1zM-6 -2h1v1h-1zM-5 -2h1v1h-1zM-4 -2h1v1h-1zM3 -2h1v1h-1zM4 -2h1v1h-1zM5 -2h1v1h-1zM6 -2h1v1h-1zM-4 -1h1v1h-1zM3 -1h1v1h-1zM-10 0h1v1h-1zM9 0h1v1h-1z"/>
+    <path fill="#fff1cf" d="M-7 -1h1v1h-1zM6 -1h1v1h-1zM-9 0h1v1h-1zM-8 0h1v1h-1zM-7 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM-9 1h1v1h-1zM-8 1h1v1h-1zM-7 1h1v1h-1zM-6 1h1v1h-1zM-5 1h1v1h-1zM-4 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM-10 2h1v1h-1zM-9 2h1v1h-1zM-7 2h1v1h-1zM-6 2h1v1h-1zM-5 2h1v1h-1zM-4 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM-8 3h1v1h-1zM-7 3h1v1h-1zM-6 3h1v1h-1zM-5 3h1v1h-1zM-4 3h1v1h-1zM-3 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM-6 4h1v1h-1zM-5 4h1v1h-1zM-4 4h1v1h-1zM-3 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM-4 5h1v1h-1zM-3 5h1v1h-1zM-2 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM-3 6h1v1h-1zM-2 6h1v1h-1zM-1 6h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM-3 7h1v1h-1zM2 7h1v1h-1zM-2 8h1v1h-1zM1 8h1v1h-1zM-1 9h1v1h-1zM0 9h1v1h-1z"/>
+    <path fill="#e5ae8a" d="M-8 2h1v1h-1zM7 2h1v1h-1zM-9 3h1v1h-1zM8 3h1v1h-1zM-8 4h1v1h-1zM-7 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM-6 5h1v1h-1zM-5 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM-4 6h1v1h-1zM3 6h1v1h-1z"/></g>
+</defs>
+<rect width="1320" height="272" fill="url(#sky)"/>
+<rect x="633" width="687" height="272" fill="url(#grid)"/>
+<g font-family="'Segoe UI', Arial, sans-serif">
+  <text class="title" x="52" y="135" font-size="79" font-weight="650" letter-spacing="-2.5" fill="#f2f5ec">Batuhan Tunç</text>
+  <text class="sub" x="56" y="192" font-size="26" font-weight="500" fill="#a2dfd4">Developer tools<tspan fill="#7792a3">  ·  </tspan>Graphics<tspan fill="#7792a3">  ·  </tspan>Backend<tspan fill="#7792a3">  ·  </tspan>Games</text>
+</g>
+<g id="flow">
+  <g transform="translate(741 140)"><use xlink:href="#wire"/><use xlink:href="#wire" transform="scale(-1 1)"/></g>
+  <use xlink:href="#next" transform="translate(855 135)"/>
+  <g transform="translate(972 140)"><use xlink:href="#fox"/><use xlink:href="#fox" transform="scale(-1 1)"/><path d="M0-40L27-36 75-83 63-14 82 11 64 13 71 21 26 52 10 72 0 78Z" fill="#6e2040" opacity=".19"/></g>
+  <use xlink:href="#next" transform="translate(1087 135)"/>
+  <use xlink:href="#pixel" transform="translate(1201 136) scale(8)"/>
+</g>
+<style>
+@media(max-width:580px){.title{font-size:89px;transform:translate(-13px,28px)}.sub{display:none}}
+</style>
+</svg>
